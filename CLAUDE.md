@@ -511,3 +511,7 @@ that ref; with the branch gone there is a single history to filter, and its `--r
 refs/heads/main` clause plus the file-unico assertions have no target left. Re-read the tool
 before running it. Never force-push without deciding it in the open: the images leave git with
 this cleanup, and after it the only copy of Codex's originals is the working disk.
+
+## Scope
+
+Work only inside this repo. Do not read other repos or files outside it unless the user names them. (Supersystem rule, 2026-12-15.)
